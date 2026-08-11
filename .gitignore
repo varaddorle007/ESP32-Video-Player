@@ -1,0 +1,34 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Local videos / large media (convert your own)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Generated local previews
+preview.png
+assets/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# PlatformIO / Arduino build junk
+.pio/
+.pioenvs/
+.piolibdeps/
+*.elf
+*.bin
+*.map
+
+# External / leftover clones (not part of this project)
+ESP32_Video_Display/
