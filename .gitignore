@@ -32,3 +32,11 @@ Thumbs.db
 
 # External / leftover clones (not part of this project)
 ESP32_Video_Display/
+
+# Added by auto-publish guard
+.env.local
+.env*.local
+*.log
+*.pyc
+env/
+*.egg-info/
